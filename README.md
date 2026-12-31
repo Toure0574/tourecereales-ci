@@ -11,6 +11,5 @@ L’entreprise propose en gros le maïs, le riz, le haricot, le sésame, l’ara
 - `index.html` : site complet en une seule page avec produits, équipe, FAQ et formulaire de devis via WhatsApp.
 
 ## Contact
-
-- Téléphone / WhatsApp : **2250719304952**
+- Téléphone / WhatsApp : **2250779963751**
 - Localisation : **Ferké, Côte d’Ivoire**
