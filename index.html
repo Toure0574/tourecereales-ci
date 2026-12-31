@@ -84,7 +84,7 @@ footer a{text-decoration:none;color:#fff}
 .lp b{font-size:1.9rem;line-height:1.1;letter-spacing:.5px}
 .lp small{color:#7a5412;font-weight:700;letter-spacing:1.5px;font-size:.8rem}
 .lp span{font-size:2rem}
-</style>
+ .catalog-tools{margin:15px 0 24px}.catalog-filters{display:grid;grid-template-columns:2fr 1fr;gap:12px}.catalog-filters input,.catalog-filters select{margin:0}.catalog-tools p{font-size:.9rem;margin:7px 0}.catalog-price{font-weight:750;margin:12px 0 4px!important}.catalog-status{display:inline-block;font-size:.8rem;font-weight:700;padding:4px 10px;border-radius:99px;background:#e6ead9;color:#284223;margin-top:8px}.catalog-status.off{background:#f3ded9;color:#713021}.catalog-empty{padding:20px}.admin-access{display:inline-block;margin:12px 0 0;font-size:.82rem;text-decoration:underline}@media(max-width:560px){.catalog-filters{grid-template-columns:1fr}}</style>
 </head>
 <body>
 <header class="nav"><div class="w">
@@ -116,7 +116,7 @@ footer a{text-decoration:none;color:#fff}
   <span class="k">Nos produits</span>
   <h2>Sept produits pour votre approvisionnement</h2>
   <p class="sub">Disponibles pour la revente en gros. Prix sur demande selon le produit et la quantité.</p>
-  <div class="grid">
+  <div class="catalog-tools" hidden id="catalog-tools"><label for="catalog-search">Rechercher un produit</label><div class="catalog-filters"><input id="catalog-search" type="search" placeholder="Maïs, arachide…"><select id="catalog-filter" aria-label="Disponibilité"><option value="">Toutes les disponibilités</option><option>Disponible</option><option>Sur demande</option><option>Indisponible</option></select></div><p id="catalog-count" aria-live="polite"></p></div><div class="grid" id="catalog-grid">
     <div class="card rv"><div class="ic">🌽</div><h3>Maïs</h3><p>Pour grossistes, commerçants et entreprises.</p><a class="q" href="#contact" data-p="Maïs">Demander un prix →</a></div>
     <div class="card rv"><div class="ic">🍚</div><h3>Riz</h3><p>Disponible en gros pour la revente.</p><a class="q" href="#contact" data-p="Riz">Demander un prix →</a></div>
     <div class="card rv"><div class="ic">🫘</div><h3>Haricot</h3><p>Pour la revente en gros et la distribution.</p><a class="q" href="#contact" data-p="Haricot">Demander un prix →</a></div>
@@ -200,7 +200,7 @@ footer a{text-decoration:none;color:#fff}
   <b>TOURE CÉRÉALES</b><br>Cultiver la qualité, livrer la confiance.
   <div class="fl"><a href="#produits">Produits</a><a href="#circuit">Fonctionnement</a><a href="#equipe">Équipe</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
   © 2026 TOURE CÉRÉALES · Ferké, Côte d’Ivoire
-</div></footer>
+<br><a class="admin-access" href="gestion.html">Gestion du catalogue</a></div></footer>
 
 <script>
 document.documentElement.classList.add("js");
@@ -218,6 +218,6 @@ if("IntersectionObserver" in window){
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
   els.forEach(function(e){io.observe(e)});
 }else{els.forEach(function(e){e.classList.add("in")})}
-</script>
+</script><script src="catalogue.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,58 @@
+[
+  {
+    "nom": "Maïs",
+    "icone": "🌽",
+    "description": "Pour grossistes, commerçants et entreprises.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  },
+  {
+    "nom": "Riz",
+    "icone": "🍚",
+    "description": "Disponible en gros pour la revente.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  },
+  {
+    "nom": "Haricot",
+    "icone": "🫘",
+    "description": "Pour la revente en gros et la distribution.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  },
+  {
+    "nom": "Sésame",
+    "icone": "🌱",
+    "description": "Pour commerçants et transformateurs.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  },
+  {
+    "nom": "Arachide",
+    "icone": "🥜",
+    "description": "Pour grossistes et transformateurs.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  },
+  {
+    "nom": "Anacarde",
+    "icone": "🌰",
+    "description": "Noix de cajou brutes.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  },
+  {
+    "nom": "Karité",
+    "icone": "🌿",
+    "description": "Amandes de karité non transformées.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  }
+]
